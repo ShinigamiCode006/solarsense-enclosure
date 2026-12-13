@@ -32,3 +32,5 @@ PCB standoffs (need real hole spacing), LCD screw holes, solar retaining clips, 
 
 ## Print orientation (set in your slicer)
 Base: open side up. Lid: flip so the outer face is down. Bracket: lay it on its side so layers run along the arm.
+
+![SolarSense preview](docs/solarsense_preview.png)
