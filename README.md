@@ -34,3 +34,5 @@ PCB standoffs (need real hole spacing), LCD screw holes, solar retaining clips, 
 Base: open side up. Lid: flip so the outer face is down. Bracket: lay it on its side so layers run along the arm.
 
 ![SolarSense preview](docs/solarsense_preview.png)
+
+[Download the MDF mock-up blueprint (PDF)](docs/SolarSense_Mockup_Blueprint.pdf?raw=true)
